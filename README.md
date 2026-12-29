@@ -6,6 +6,9 @@ O aplicativo funciona localmente, sem necessidade de conta ou conexão com a int
 
 O design do aplicativo foi desenhado a mão por mim.
 
+<img width="632" height="505" alt="image" src="https://github.com/user-attachments/assets/cf44452b-ed47-4b06-89cd-2d03e3ac3617" />
+
+
 ## Tecnologias utilizadas
 
 | Tecnologia | Uso no projeto |
