@@ -1,8 +1,25 @@
 ﻿# StudyApp
 
-Aplicativo desktop para organizar a rotina de estudos, manter o foco e acompanhar o tempo dedicado a cada matéria. O StudyApp reúne um temporizador Pomodoro, uma checklist e gráficos em uma janela compacta, com cores suaves, ilustrações e tipografia personalizada.
+Aplicativo desktop para organizar a rotina de estudos, manter o foco e acompanhar o tempo dedicado a cada matéria. O StudyApp reúne um temporizador Pomodoro, uma checklist e gráficos de horas estudadas e materias estudas.
 
 O aplicativo funciona localmente, sem necessidade de conta ou conexão com a internet durante o uso.
+
+O design do aplicativo foi desenhado a mão por mim.
+
+## Tecnologias utilizadas
+
+| Tecnologia | Uso no projeto |
+| --- | --- |
+| Python | Lógica do aplicativo e organização dos módulos. |
+| PySide6 / Qt | Interface desktop, eventos, temporizador, animações e alertas sonoros. |
+| QPainter | Desenho dos gráficos e do texto do temporizador. |
+| QSettings e JSON | Persistência local de tarefas, matérias e registros de estudo. |
+| Qt Style Sheets | Personalização visual dos componentes. |
+| PyInstaller | Geração do executável e inclusão dos recursos visuais. |
+| Pillow | Dependência de apoio ao empacotamento. |
+| PowerShell e CMD | Automação do pacote para Windows, instalação e criação de atalhos. |
+
+As dependências de execução estão em [requirements.txt](requirements.txt), e as de empacotamento em [requirements-build.txt](requirements-build.txt).
 
 ## Funcionalidades
 
@@ -45,22 +62,7 @@ O gráfico por matéria considera todo o histórico registrado. Entradas sem ass
 - Movimentação da janela ao arrastar sua região superior.
 - Tema visual com fonte DynaPuff, ícones e imagens locais.
 
-> **Estado atual:** a tela **Favoritos**, acessada pelo coração, ainda contém apenas um conteúdo de teste. O Pomodoro não adiciona horas automaticamente ao histórico; os registros devem ser feitos na tela **Horas estudadas**.
-
-## Tecnologias utilizadas
-
-| Tecnologia | Uso no projeto |
-| --- | --- |
-| Python | Lógica do aplicativo e organização dos módulos. |
-| PySide6 / Qt | Interface desktop, eventos, temporizador, animações e alertas sonoros. |
-| QPainter | Desenho dos gráficos e do texto do temporizador. |
-| QSettings e JSON | Persistência local de tarefas, matérias e registros de estudo. |
-| Qt Style Sheets | Personalização visual dos componentes. |
-| PyInstaller | Geração do executável e inclusão dos recursos visuais. |
-| Pillow | Dependência de apoio ao empacotamento. |
-| PowerShell e CMD | Automação do pacote para Windows, instalação e criação de atalhos. |
-
-As dependências de execução estão em [requirements.txt](requirements.txt), e as de empacotamento em [requirements-build.txt](requirements-build.txt).
+> **Estado atual:** a tela **Favoritos**, acessada pelo coração, ainda contém apenas um conteúdo de teste, essa tela ainda não foi implementada. O Pomodoro não adiciona horas automaticamente ao histórico; os registros devem ser feitos na tela **Horas estudadas**.
 
 ## Como instalar no Windows
 
